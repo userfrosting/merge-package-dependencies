@@ -44,7 +44,7 @@ importers:
         version: 1.1.9
       ava:
         specifier: ^8.0.1
-        version: 8.6.0(supports-color@8.1.1)
+        version: 8.6.1(supports-color@8.1.1)
       c8:
         specifier: ^12.0.0
         version: 12.0.0
@@ -678,8 +678,8 @@ packages:
   async-sema@3.1.1:
     resolution: {integrity: sha512-tLRNUXati5MFePdAk8dw7Qt7DpxPB60ofAgn8WRhW6a2rcimZnYBP9oxHiv0OHy+Wz7kPMG+t4LGdt31+4EmGg==}
 
-  ava@8.6.0:
-    resolution: {integrity: sha512-+dL6qq7ptAtq2Oci0DwgBwMFzyTvEJgl+aLhEFIGUAE5PXU3iTCib5LQ2JBBb3iESCTnxdCbYZfoFICWG++mDA==}
+  ava@8.6.1:
+    resolution: {integrity: sha512-wb4Umq4es7RXDt0tFjEAWQ3MReG9THUD/z9ZzczM1H+UtCfVPg9CNPsSkUdKf81dAaHaLP9NxT9xLJfLMpCWJg==}
     engines: {node: ^22.20 || ^24.12 || >=26}
     hasBin: true
     peerDependencies:
@@ -1010,6 +1010,7 @@ packages:
   glob@13.0.7:
     resolution: {integrity: sha512-wfsFgXQ8A3SEI9XGf7Nl3Y9l7ffSrGh7SUCT7vU/2CzYPep9kjxAn1S40F9OPKxAMGCVl7HtNlJhrCJUeUq83g==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@5.0.0:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
@@ -2102,7 +2103,7 @@ snapshots:
 
   async-sema@3.1.1: {}
 
-  ava@8.6.0(supports-color@8.1.1):
+  ava@8.6.1(supports-color@8.1.1):
     dependencies:
       '@vercel/nft': 1.11.0(supports-color@8.1.1)
       acorn: 8.19.0
